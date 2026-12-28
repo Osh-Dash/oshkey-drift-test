@@ -142,7 +142,7 @@ html, body, #canvas { touch-action: none; -webkit-user-select: none; user-select
 			var box = document.createElement('form'), input = document.createElement('input'), go = document.createElement('button'), say = document.createElement('p'), title = document.createElement('h1');
 			box.id = 'osh-gate';
 			title.textContent = '\uD83D\uDD12 ' + (ar ? 'اكتب كلمة السر' : 'Enter the password');
-			input.id = 'osh-pass'; input.type = 'text'; input.dir = 'ltr'; input.placeholder = 'xxxx-xxxx-xxxx';
+			input.id = 'osh-pass'; input.type = 'text'; input.dir = 'ltr'; input.placeholder = '\u2022\u2022\u2022\u2022\u2022';
 			['autocomplete', 'autocorrect', 'autocapitalize'].forEach(function (a) { input.setAttribute(a, 'off'); });
 			input.setAttribute('spellcheck', 'false');
 			go.type = 'submit'; go.textContent = ar ? 'افتح' : 'Open';
